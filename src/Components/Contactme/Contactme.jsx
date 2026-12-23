@@ -82,7 +82,7 @@ const Contactme = () => {
                 <div>
                   <p className="text-gray-400 text-sm">Location</p>
                   <p className="text-white text-sm md:text-base">
-                    Butwal, Rupandehi, Nepal
+                    Tilottama, Rupandehi, Nepal
                   </p>
                 </div>
               </div>
